@@ -73,7 +73,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <a href="https://webf5.au" className="hover:text-golden transition-colors">
+                <a href="https://webf5.com.au" className="hover:text-golden transition-colors">
                   Web Design by Web F5
                 </a>
               </li>
